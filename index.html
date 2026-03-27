@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MS Word</title>
+    <link rel="shortcut icon" href="ms-wordLogo.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="header">
+  <h1>Text Editor Pro</h1>
+</div>
+
+<div class="toolbar">
+  <div class="group">
+    <button id="plus">➕</button>
+    <button id="minus">➖</button>
+  </div>
+
+  <div class="group">
+    <button id="bold"><b>B</b></button>
+    <button id="italic"><i>I</i></button>
+    <button id="underline"><u>U</u></button>
+  </div>
+
+  <div class="group">
+    <input type="color" id="color">
+  </div>
+
+  <div class="group">
+    <input type="color" id="background">
+  </div>
+
+  <div class="group">
+    <select id="font">
+      <option value="Arial">Arial</option>
+      <option value="Calibri">Calibri</option>
+      <option value="Times New Roman">Times New Roman</option>
+      <option value="Verdana">Verdana</option>
+      <option value="Courier New">Courier New</option>
+      <option value="Georgia">Georgia</option>
+      <option value="Tahoma">Tahoma</option>
+      <option value="Trebuchet MS">Trebuchet MS</option>
+      <option value="Impact">Impact</option>
+      <option value="Comic Sans MS">Comic Sans MS</option>
+    </select>
+  </div>
+
+  <div class="group">
+    <button id="clear">Clear</button>
+  </div>
+</div>
+<div id="para" contenteditable="true">
+Enter your text here...
+</div>
+</body>
+<script src="app.js"></script>
+</html>

@@ -1,0 +1,72 @@
+
+.header h1 {
+  background: #2b579a; 
+  color: white;
+  padding: 15px 20px;
+  font-size: 26px;
+  margin: 0;
+  text-align: center;
+  letter-spacing: 1px;
+  border-radius: 8px 8px 0 0; 
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  font-family: Arial, Helvetica, sans-serif
+}
+
+.toolbar {
+    margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  background: #ffffff;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+
+.toolbar .group {
+  display: flex;
+  gap: 6px;
+  padding-right: 12px;
+  border-right: 1px solid #ccc;
+}
+
+.toolbar .group:last-child {
+  border-right: none;
+}
+
+button, select, input[type="color"] {
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover, select:hover, input[type="color"]:hover {
+  background: #e6f0ff;
+  border-color: #2b579a;
+}
+
+button {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+input[type="color"], select {
+  height: 35px;
+}
+
+#para {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  min-height: 250px;
+  line-height: 1.6;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  outline: none;
+  cursor: text;
+}
